@@ -1,0 +1,6 @@
+[core]
+    remote = aws-remote
+['remote "jhon1142"']
+    url = https://github.com/jhon1142/Taller-3-despliegue-
+['remote "aws-remote"']
+    url = s3://taller3jr-dvcstore
